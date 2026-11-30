@@ -1,0 +1,11 @@
+title: El equipo todavía funciona, pero ya está avisando
+tag: Monitoreo de Vibración
+date: 2026-11-28
+---
+Un rodamiento, un acoplamiento o un motor no fallan de un día para otro. Semanas o meses antes de una falla visible, su firma de vibración ya empezó a cambiar: el equipo sigue funcionando con normalidad aparente, pero ya está avisando.
+
+El problema es que ese aviso casi nunca es perceptible para un operador. Para cuando alguien escucha un ruido distinto o siente una vibración anormal al tacto, la falla suele estar en una etapa bastante más avanzada de lo que parece desde afuera.
+
+El monitoreo continuo de vibración no reemplaza el criterio del mantenedor, le da semanas de ventaja. El valor real no está en instalar un sensor, sino en acumular el historial suficiente para distinguir una variación normal de operación de una tendencia real de degradación.
+
+¿Tu mantenimiento reacciona cuando el equipo falla o detecta la tendencia semanas antes?

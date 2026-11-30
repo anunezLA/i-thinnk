@@ -1,0 +1,11 @@
+title: Cuando todo alarma, nada alarma de verdad
+tag: Gestión de Alarmas
+date: 2026-11-30
+---
+Un sistema de control con miles de alarmas configuradas suena como un sistema seguro, hasta que se revisa cuántas de esas alarmas realmente requieren una acción distinta del operador, y cuántas solo agregan ruido a la pantalla.
+
+El fenómeno se llama fatiga de alarma: cuando una señal crítica aparece mezclada con decenas de alarmas de baja relevancia en el mismo panel, el operador deja de tratarlas con prioridades distintas: todas se vuelven ruido de fondo, incluida la que sí importaba.
+
+Un programa de racionalización de alarmas no agrega tecnología nueva: revisa cada alarma existente contra su consecuencia real y elimina o reclasifica las que no ameritan la prioridad que tienen hoy. La meta no es más visibilidad, es que cuando algo realmente importante suena, se note la diferencia.
+
+¿Sabes cuántas alarmas recibe en promedio tu sala de control por turno, o nunca se ha medido ese número?

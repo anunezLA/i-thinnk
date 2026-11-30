@@ -2,13 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://i-thinnk.com/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://i-thinnk.com/ideas/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://i-thinnk.com/ideas/2026-11-30-fatiga-de-alarma-sala-control/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://i-thinnk.com/ideas/2026-11-29-interferencias-entre-especialidades/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://i-thinnk.com/ideas/2026-11-28-vibracion-aviso-antes-de-falla/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://i-thinnk.com/ideas/2026-11-27-calor-residual-chimenea/</loc>
@@ -18,21 +33,6 @@
   <url>
     <loc>https://i-thinnk.com/ideas/2026-11-26-reserva-contingencia-proyecto/</loc>
     <lastmod>2026-11-26</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://i-thinnk.com/ideas/2026-11-25-medidor-agua-proceso-servicio/</loc>
-    <lastmod>2026-11-25</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://i-thinnk.com/ideas/2026-11-24-matriz-desgaste-pdi/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://i-thinnk.com/ideas/2026-11-23-oee-tiempo-real/</loc>
-    <lastmod>2026-11-23</lastmod>
     <priority>0.6</priority>
   </url>
   <url>

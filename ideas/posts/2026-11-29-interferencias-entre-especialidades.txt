@@ -1,0 +1,11 @@
+title: Cuando cada especialidad diseñó su parte por separado
+tag: Diseño de Proyectos
+date: 2026-11-29
+---
+Piping, eléctrico, estructural y mecánico suelen avanzar sus diseños en paralelo, cada disciplina optimizando su propio alcance, hasta que llega el momento de construir todo junto, en el mismo espacio físico, al mismo tiempo.
+
+Ahí aparecen las interferencias: una bandeja eléctrica que cruza exactamente por donde debía pasar una cañería, una viga estructural que bloquea el acceso a una válvula que alguien va a tener que operar todas las semanas. Ninguna disciplina se equivocó en su propio diseño: el problema es que nadie los superpuso a tiempo.
+
+Resolver eso en terreno, durante la construcción, casi siempre cuesta mucho más que resolverlo en una revisión de diseño, porque en terreno ya hay material comprado, soportes instalados y un programa de obra que no espera. Revisar interferencias entre especialidades debería ser parte del diseño, no un trámite que se hace al final.
+
+¿Tu proyecto revisa interferencias entre especialidades durante el diseño o las descubre durante la construcción?

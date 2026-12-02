@@ -1,0 +1,11 @@
+title: Un pellet más duro no siempre es un pellet mejor
+tag: Pelletizado, PDI
+date: 2026-12-01
+---
+Aumentar presión y temperatura en la matriz de pelletizado produce un pellet más duro y con menos finos, una mejora clara en el índice de durabilidad del pellet (PDI). Pero pasado cierto punto, esa misma dureza empieza a jugar en contra del resultado que realmente importa.
+
+El PDI mide resistencia física al manejo y transporte, no qué tan dispuesto está el animal a consumir ese pellet. Un producto excesivamente duro, o sobreprocesado térmicamente, puede reducir el consumo voluntario, y ningún número de durabilidad lo va a mostrar, porque mide una propiedad distinta.
+
+Optimizar el proceso solo contra el PDI, sin cruzarlo con el consumo real registrado en comedero, puede terminar mejorando un indicador de planta mientras empeora silenciosamente la conversión alimenticia que se buscaba mejorar desde el principio.
+
+¿Optimizas la dureza del pellet contra el PDI, o también contra el consumo real que registra en el comedero?

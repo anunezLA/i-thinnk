@@ -1,0 +1,11 @@
+title: El cambio a LED que se paga solo (y el que no)
+tag: Eficiencia Energética
+date: 2026-12-04
+---
+El ahorro eléctrico directo de cambiar iluminación convencional por LED es real y fácil de calcular: esa parte del proyecto casi nunca falla. Donde sí falla, con frecuencia, es en el diseño del recambio y en el orden de priorización.
+
+Instalar LED sin recalcular los niveles de iluminancia requeridos para cada área específica puede terminar en espacios sobre-iluminados (desperdiciando parte del ahorro) o sub-iluminados (afectando seguridad operacional): el error no está en la tecnología, está en tratar el recambio como un simple cambio de luminaria uno a uno.
+
+El retorno de inversión tampoco es uniforme dentro de la misma planta: un área con luz encendida 16 horas al día recupera la inversión mucho más rápido que un recinto de uso ocasional. Priorizar el recambio por horas reales de uso, en vez de por antigüedad de las luminarias, cambia completamente el retorno del proyecto completo.
+
+¿Priorizaste el cambio a LED por horas reales de uso de cada área, o por orden de antigüedad de las luminarias?

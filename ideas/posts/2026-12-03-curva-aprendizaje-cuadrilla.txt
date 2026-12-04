@@ -1,0 +1,11 @@
+title: La primera semana de una cuadrilla nueva rinde menos
+tag: Curva de Aprendizaje
+date: 2026-12-03
+---
+Una cuadrilla recién incorporada a un proyecto, aunque tenga experiencia previa comprobada, no rinde igual su primera semana que su quinta. Necesita tiempo para familiarizarse con el layout del sitio, los procedimientos locales y las particularidades del equipo con el que va a trabajar.
+
+El problema aparece cuando el cronograma asume rendimiento de régimen desde el día uno de cada incorporación nueva. En ese escenario, el atraso que se genera durante la curva de aprendizaje no es culpa de nadie en particular: es un resultado matemático de haber planificado sin considerar un fenómeno conocido y medible.
+
+Modelar esa curva, estimando un rendimiento reducido en las primeras semanas que se recupera progresivamente, produce un cronograma que efectivamente se puede cumplir, en vez de uno que acumula atraso estructural cada vez que se incorpora personal nuevo.
+
+¿Tu cronograma asume rendimiento de régimen desde el día uno de cada cuadrilla nueva, o modela la curva de aprendizaje real?

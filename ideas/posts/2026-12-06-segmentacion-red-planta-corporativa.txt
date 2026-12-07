@@ -1,0 +1,11 @@
+title: La red de planta y la red corporativa no deberían ser la misma
+tag: Ciberseguridad Industrial
+date: 2026-12-06
+---
+Muchas plantas conectan sus PLC y su SCADA a la misma red que usan los computadores de oficina y el correo electrónico, sin una separación real entre el mundo operativo (OT) y el mundo corporativo (IT).
+
+La segmentación de red resuelve esto con firewalls y zonas desmilitarizadas (DMZ) entre ambos mundos, de forma que el tráfico entre IT y OT pasa por puntos de control explícitos en lugar de fluir libremente por la misma infraestructura.
+
+Los incidentes de ciberseguridad industrial más costosos de los últimos años no empezaron atacando un PLC directamente: empezaron en la red corporativa, con un correo o una credencial comprometida, y se movieron lateralmente hasta llegar a la planta porque nada los detuvo en el camino.
+
+¿Tu red de planta está segmentada de la red corporativa, o es la misma red con más cables?

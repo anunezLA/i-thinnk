@@ -1,0 +1,11 @@
+title: Cuando la materia prima deja de fluir dentro del silo
+tag: Silos y Puenteo
+date: 2026-12-08
+---
+Un puenteo ocurre cuando la materia prima dentro de un silo forma un arco sólido que soporta su propio peso, dejando un vacío debajo: el sensor de nivel sigue marcando contenido, pero la descarga simplemente no fluye.
+
+Esto no siempre es visible desde afuera: un silo puede verse lleno según el instrumento y seguir sin entregar material al proceso, porque el puenteo ocurre en el interior, lejos de cualquier punto de inspección visual rápida en planta.
+
+Golpear la pared del silo por fuera para romper el puente es una solución de emergencia, no una corrección real: el problema vuelve a aparecer con la siguiente carga si no se ajusta el ángulo de descarga, la geometría de la tolva o la humedad del material que lo está causando.
+
+¿Tus silos de materia prima han tenido paradas de descarga que se resolvieron golpeando la pared, sin diagnosticar la causa?

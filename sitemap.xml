@@ -2,13 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://i-thinnk.com/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://i-thinnk.com/ideas/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://i-thinnk.com/ideas/2026-12-08-puenteo-silo-materia-prima/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://i-thinnk.com/ideas/2026-12-06-segmentacion-red-planta-corporativa/</loc>
@@ -28,11 +33,6 @@
   <url>
     <loc>https://i-thinnk.com/ideas/2026-12-03-curva-aprendizaje-cuadrilla/</loc>
     <lastmod>2026-12-03</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://i-thinnk.com/ideas/2026-12-02-reciclable-y-valorizable-no-son-lo-mismo/</loc>
-    <lastmod>2026-12-02</lastmod>
     <priority>0.6</priority>
   </url>
   <url>

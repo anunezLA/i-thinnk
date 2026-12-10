@@ -1,0 +1,11 @@
+title: El motor que arranca a full cuando podría arrancar suave
+tag: Motores y Variadores
+date: 2026-12-10
+---
+Un arranque directo conecta el motor a plena tensión desde el instante cero, generando una corriente de arranque de hasta siete veces la nominal: un golpe eléctrico y mecánico que se repite cada vez que el equipo parte, aunque nadie lo note en el día a día.
+
+Un variador de frecuencia (VFD) cambia la pregunta: permite que el motor acelere gradualmente hasta su velocidad de operación, reduciendo ese golpe inicial y, en procesos con carga variable, ajustando la velocidad real del motor a lo que el proceso efectivamente necesita en cada momento.
+
+Esto no significa que todo motor necesite un variador. Un motor que trabaja siempre a velocidad fija y arranca pocas veces al día puede no justificar la inversión: el caso de negocio depende de la frecuencia de arranque y de si la carga real varía durante la operación, no de una regla general.
+
+¿Sabes cuántos de tus motores de carga variable siguen arrancando directo, en lugar de con variador de frecuencia?

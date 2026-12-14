@@ -1,0 +1,11 @@
+title: Probar cambios en una copia digital antes de tocar la planta real
+tag: Gemelo Digital
+date: 2026-12-14
+---
+Un gemelo digital es un modelo que se actualiza con datos reales de la planta, no una simulación estática: refleja el estado actual del proceso, no una foto de cómo se diseñó originalmente hace años.
+
+Su valor práctico está en que un cambio de parámetro, una nueva secuencia de arranque o un ajuste de setpoint pueden probarse primero ahí, viendo el efecto proyectado antes de aplicarlo en el equipo físico que está produciendo en ese momento.
+
+Un gemelo digital no requiere construir la planta desde cero con esa tecnología integrada: se puede construir sobre una planta existente, a partir de los datos históricos de proceso que probablemente ya se están registrando hoy sin usarse para esto.
+
+¿Cuántos cambios de proceso en tu planta se prueban primero en algún modelo, y cuántos se prueban directamente en el equipo real?

@@ -1,0 +1,11 @@
+title: La lección que se aprendió y que nadie volvió a leer
+tag: Lecciones Aprendidas
+date: 2026-12-12
+---
+Muchos proyectos industriales cierran con un informe de lecciones aprendidas que efectivamente se escribe, se entrega y se archiva, y que después nadie vuelve a abrir antes de iniciar el siguiente proyecto similar.
+
+Sin un proceso que obligue a revisar las lecciones de proyectos anteriores en la etapa de planificación, es común repetir exactamente el mismo error de interfaz entre contratistas, de secuencia de actividades o de estimación de plazos que ya costó tiempo y dinero una vez.
+
+Lo que realmente cambia esto no es escribir mejores informes, es convertir las lecciones aprendidas en una checklist breve y específica, revisada obligatoriamente al planificar un proyecto del mismo tipo; eso transforma el registro de un archivo que nadie lee en una herramienta que previene errores de verdad.
+
+¿Alguien revisa las lecciones aprendidas de proyectos anteriores antes de planificar uno nuevo, o el informe se archiva y ya?

@@ -1,0 +1,9 @@
+title: Un sensor mal calibrado miente con total confianza
+tag: Calibración de Sensores
+date: 2026-12-16
+---
+Un sensor que se desvió de su calibración sigue entregando un número: el sistema de control lo toma como válido, y nada en la pantalla distingue un dato correcto de uno que lleva semanas desviándose silenciosamente.
+
+Las plataformas de calibración remota cambian esto: permiten comparar la lectura del sensor contra un patrón de referencia sin sacarlo de su punto de instalación, reduciendo el tiempo de intervención y el riesgo de reinstalarlo mal después de la verificación. Calibrar con más frecuencia no es automáticamente mejor, la frecuencia correcta depende de cuánto se desvía ese sensor en particular con el tiempo y de qué tan crítica es la decisión de proceso que se toma con su dato, no de una regla genérica aplicada a todos por igual.
+
+¿Sabes cuándo se calibró por última vez cada sensor crítico de tu planta, o solo cuándo se instaló?

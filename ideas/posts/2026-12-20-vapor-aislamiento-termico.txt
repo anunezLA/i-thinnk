@@ -1,0 +1,11 @@
+title: El vapor que se enfría antes de llegar a donde se necesita
+tag: Eficiencia Energética Vapor
+date: 2026-12-20
+---
+Un tramo de tubería de vapor sin aislar, o con aislamiento dañado, pierde calor continuamente al ambiente: ese calor perdido es energía que ya se pagó para generar en la caldera y que nunca llega a cumplir su función en el proceso.
+
+El problema es que el aislamiento térmico deteriorado no detiene la producción, así que suele postergarse frente a prioridades más urgentes, pero el costo energético de esa pérdida continúa sumando mes a mes, visible solo en la cuenta de combustible, nunca en un indicador que alguien revise a diario.
+
+Una inspección termográfica recorriendo la red de vapor identifica en minutos los tramos con pérdida de calor relevante, convirtiendo un problema difuso y repartido en toda la planta en una lista concreta y priorizada de puntos a reparar.
+
+¿Cuándo fue la última vez que se inspeccionó térmicamente la red de vapor completa de tu planta?

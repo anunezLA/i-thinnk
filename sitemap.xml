@@ -2,13 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://i-thinnk.com/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://i-thinnk.com/ideas/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://i-thinnk.com/ideas/2026-12-20-vapor-aislamiento-termico/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://i-thinnk.com/ideas/2026-12-18-perdida-antes-del-silo/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://i-thinnk.com/ideas/2026-12-16-sensor-mal-calibrado/</loc>
@@ -23,16 +33,6 @@
   <url>
     <loc>https://i-thinnk.com/ideas/2026-12-12-lecciones-aprendidas-proyectos/</loc>
     <lastmod>2026-12-12</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://i-thinnk.com/ideas/2026-12-10-motor-arranque-directo-variador/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://i-thinnk.com/ideas/2026-12-08-puenteo-silo-materia-prima/</loc>
-    <lastmod>2026-12-08</lastmod>
     <priority>0.6</priority>
   </url>
   <url>

@@ -1,0 +1,11 @@
+title: Lo que se pierde antes de llegar al silo
+tag: Pérdidas de Material
+date: 2026-12-18
+---
+Cada transferencia entre transportadores, elevadores y ductos en una planta de alimento balanceado genera caída de polvo fino y pérdida de material, individualmente pequeña, pero acumulada en varias transferencias por lote y sostenida en el tiempo.
+
+Comparar el peso de materia prima recibida contra el peso que efectivamente llega al proceso, transferencia por transferencia, es la única forma real de localizar dónde se concentra esa pérdida, en lugar de asumir que está distribuida uniformemente en todo el circuito.
+
+El polvo fino que se pierde en el transporte no es solo un tema de costo de material: también es un riesgo de explosión de polvo combustible y un tema de limpieza industrial que suele quedar fuera de la conversación cuando el foco está solo en el rendimiento.
+
+¿Has medido cuánta materia prima se pierde entre la recepción y el ingreso al proceso, o asumes que llega completa?

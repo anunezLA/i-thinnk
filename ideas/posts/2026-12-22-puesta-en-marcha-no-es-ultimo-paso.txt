@@ -1,0 +1,11 @@
+title: La puesta en marcha no es el último paso de instalar
+tag: Puesta en Marcha
+date: 2026-12-22
+---
+Un equipo puede estar completamente instalado, cableado y conectado, y aún no estar listo para operar: la puesta en marcha (commissioning) es la etapa que verifica que realmente funciona como se diseñó, no un paso administrativo adicional al final del proyecto.
+
+Un commissioning bien hecho incluye pruebas de lazos de control, verificación de interlocks de seguridad, ajuste de parámetros con el proceso real operando y pruebas de carga progresiva. No es simplemente "encender el equipo y ver qué pasa" el primer día.
+
+Saltarse etapas de commissioning para cumplir una fecha de entrega comprometida traslada el riesgo de encontrar problemas durante la instalación hacia encontrarlos durante la operación real, con producción y seguridad del personal en juego en ese momento.
+
+¿El plan de tu proyecto distingue entre "instalación terminada" y "puesta en marcha completada", o los trata como lo mismo?

@@ -1,0 +1,11 @@
+title: Si un sensor se cae, ¿qué pasa con el control?
+tag: Control Fail-Safe
+date: 2026-12-24
+---
+La mayoría de los lazos de control asumen que la señal del sensor siempre va a estar disponible, hasta que un cable se corta, un sensor falla físicamente, o la comunicación se interrumpe, y el lazo no tiene un plan definido para ese momento.
+
+Tener un segundo sensor midiendo la misma variable, o una estimación por modelo que pueda sustituir temporalmente la medición real, permite que el control siga operando de forma segura mientras se resuelve la falla de la señal principal, en lugar de quedar a ciegas.
+
+Un diseño fail-safe define explícitamente qué estado debe tomar el proceso cuando una señal crítica se pierde, y ese estado casi siempre debería ser el más conservador posible, no simplemente "mantener el último valor conocido" como si nada hubiera cambiado.
+
+¿Qué hace tu sistema de control si la señal de un sensor crítico se pierde por completo durante la operación?

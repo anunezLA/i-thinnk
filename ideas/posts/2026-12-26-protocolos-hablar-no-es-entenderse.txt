@@ -1,0 +1,11 @@
+title: Que dos sistemas "hablen" no significa que se entiendan
+tag: Protocolos Industriales
+date: 2026-12-26
+---
+Modbus, OPC UA y MQTT no son competidores entre sí, son herramientas para contextos distintos: Modbus para enlaces punto a punto simples y antiguos, OPC UA para modelar información compleja con contexto semántico, MQTT para telemetría liviana hacia muchos suscriptores a la vez.
+
+El problema real en la mayoría de las plantas no es elegir el protocolo correcto, es el middleware: cuando un PLC habla Modbus, el SCADA espera OPC UA y la plataforma en la nube pide MQTT, alguien tiene que traducir entre los tres, y esa traducción mal diseñada es exactamente donde se pierden datos o se introducen retrasos que nadie detecta hasta que generan un problema de proceso.
+
+Elegir equipos que "soportan" un protocolo estándar no garantiza que se integren sin trabajo adicional: cada integración real necesita mapear variables específicas, definir frecuencias de actualización razonables y probar el conjunto bajo carga real, no solo en una prueba de laboratorio.
+
+¿Sabes cuántos protocolos distintos conviven hoy en tu planta, y quién es responsable de traducir entre ellos?

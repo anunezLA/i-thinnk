@@ -1,0 +1,11 @@
+title: La fórmula en papel y la fórmula real, lado a lado
+tag: Formulación Alimento
+date: 2026-12-28
+---
+La fórmula teórica define qué debería contener el alimento balanceado según la receta formulada; el análisis bromatológico mide qué contiene realmente el lote que salió de producción, y ambas no siempre coinciden, aunque el proceso se haya ejecutado según el procedimiento estándar.
+
+La diferencia entre ambas puede venir de variación en la composición real de la materia prima recibida, de pequeñas desviaciones de dosificación durante el proceso, o de pérdidas que ocurren en distintas etapas del circuito y que la formulación teórica no captura.
+
+Comparar sistemáticamente fórmula teórica contra análisis bromatológico, lote a lote, es lo que permite ajustar la formulación con datos reales de lo que efectivamente está pasando en planta, en lugar de asumir que el papel y el producto siempre coinciden sin verificarlo.
+
+¿Comparas la fórmula teórica contra el análisis bromatológico del lote real, o confías en que coinciden?

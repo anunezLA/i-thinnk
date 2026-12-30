@@ -1,0 +1,11 @@
+title: ¿Cuánta energía usas por tonelada producida?
+tag: Eficiencia Energética
+date: 2026-12-30
+---
+El consumo eléctrico total de una planta sube y baja con el volumen de producción: sin normalizar ese consumo por tonelada producida, es imposible saber si la planta realmente se volvió más o menos eficiente de un período a otro.
+
+El indicador que resuelve esto es simple: dividir el consumo energético del período por las toneladas producidas en ese mismo período da un número comparable mes a mes, y comparable también contra otras plantas similares dentro del mismo rubro industrial.
+
+Sin un punto de referencia externo o histórico, sin embargo, un indicador de kWh por tonelada queda flotando sin contexto real: el benchmarking contra los propios períodos anteriores, o contra estándares conocidos del sector, es lo que finalmente le da sentido útil a esa cifra.
+
+¿Tu planta reporta consumo energético en kWh totales, o en kWh por tonelada producida?
